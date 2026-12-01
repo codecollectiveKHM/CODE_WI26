@@ -46,6 +46,8 @@ Bling out your terminal: [hyper](https://hyper.is/) customizable terminal/consol
 
 ## Cool libraries
 
+[HTML for People](https://www.aesthetic-programming.net/) not a library, just a resource for HTML and CSS
+
 [quarto](https://quarto.org/), a framework for presenting or publishing text and data in many formats, including interactively. For example, can run Python (Jupyter notebooks), R, Javascript (Observable), and Julia language cells embedded in web sites
 
 More tools to come... share what you use!
@@ -74,6 +76,8 @@ Talk to Sarah re working with any of these options
 
 [Caddy](https://caddyserver.com/) starting up own server, alt to nginx
 
-[Matrix] and Conduit server self-hosting
+[Matrix]() and Conduit server self-hosting
+
+[awesome self-hosted resource list](https://github.com/awesome-selfhosted/awesome-selfhosted)
 
 
