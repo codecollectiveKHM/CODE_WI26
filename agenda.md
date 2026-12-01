@@ -1,5 +1,22 @@
 # Seminar Weekly Agenda
 
+## 03_Dec Agenda
+
+1. Check-ins
+    1. FYIs/Followups
+    1. Course Check-In
+    1. Temp Check
+1. Discussion
+    1. Couldry & Mejias, Crawford & Joler, Nakamura, Ciston et al.
+1. Code Workshop
+    1. Young & Chao
+    1. **Break**
+1. Coworking / Projects
+    1. Loops, Strings, Files, Lists, Dictionaries, Tuples
+    1. More Git & Terminal
+1. Checkouts & FYIs
+    1. Co-Working Next Week, No Seminar, Make a Sprechstunde
+
 ## 26_Nov Agenda
 
 1. Check-ins > Send location reminder email
