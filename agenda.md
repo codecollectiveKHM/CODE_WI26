@@ -3,7 +3,9 @@
 ## 03_Dec Agenda
 
 1. Check-ins
-    1. FYIs/Followups
+    1. FYIs/Followups 
+        - Next week open lab (no seminar)
+        - Following week, Ting's workshop at Code & Context
     1. Course Check-In
     1. Temp Check
 1. Discussion
